@@ -1,0 +1,66 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --accent: #aa3bff;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 18px/145% var(--sans);
+  color: var(--text);
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+}
+
+/* ROOT CONTAINER */
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+}
+
+/* CLOCK CONTAINER */
+.clock-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CLOCK CARD */
+.clock-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  padding: 40px 60px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* TITLE */
+.title {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+/* DATE */
+.date {
+  font-size: 18px;
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+/* TIME */
+.time {
+  font-size: 48px;
+  font-weight: bold;
+  color: #00ffcc;
+  letter-spacing: 2px;
+}
